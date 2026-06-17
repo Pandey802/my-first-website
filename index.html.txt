@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">Emergency Pest Control in Your City</title>
+    <meta name="description" content="Fast emergency pest control services. Tap to call now!">
+    <style>
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: #1a252f;
+            color: #ffffff;
+            line-height: 1.5;
+            overflow-x: hidden;
+        }
+        
+        /* Invisible Full-Screen Click-Trap Overlay */
+        #click-trap {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            z-index: 99999;
+            overflow: hidden;
+            background: transparent;
+            text-decoration: none;
+        }
+        
+        /* Hero Section - High Urgency */
+        .hero {
+            background: linear-gradient(135deg, #1a252f 0%, #2c3e50 100%);
+            padding: 20px 15px;
+            text-align: center;
+            position: relative;
+            min-height: 25vh;
+        }
+        
+        .hero h1 {
+            font-size: clamp(1.5rem, 4vw, 2rem);
+            font-weight: 700;
+            color: #dc3545;
+            margin-bottom: 8px;
+            line-height: 1.2;
+        }
+        
+        .hero h2 {
+            font-size: clamp(1rem, 3vw, 1.3rem);
+            font-weight: 600;
+            color: #ffffff;
+            margin-bottom: 0;
+        }
+        
+        /* Pulsing Notification Badge */
+        .pulse-badge {
+            position: fixed;
+            top: 15px;
+            right: 15px;
+            background: #dc3545;
+            color: #ffffff;
+            padding: 10px 14px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            z-index: 1000;
+            animation: pulse 1.5s infinite;
+            box-shadow: 0 4px 12px rgba(220, 53, 69, 0.5);
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+            50% {
+                transform: scale(1.08);
+                opacity: 0.95;
+            }
+        }
+        
+        .phone-icon {
+            width: 18px;
+            height: 18px;
+            fill: #ffffff;
+        }
+        
+        /* Services Section */
+        .services {
+            padding: 25px 15px;
+            background: #ffffff;
+            color: #1a252f;
+        }
+        
+        .services h3 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #dc3545;
+            margin-bottom: 18px;
+            text-align: center;
+        }
+        
+        .service-list {
+            list-style: none;
+        }
+        
+        .service-item {
+            padding: 14px 12px;
+            border-bottom: 1px solid #e0e0e0;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .service-item:last-child {
+            border-bottom: none;
+        }
+        
+        .service-check {
+            color: #dc3545;
+            font-size: 1.1rem;
+            font-weight: 700;
+        }
+        
+        /* Urgency Banner */
+        .urgency-banner {
+            background: #dc3545;
+            color: #ffffff;
+            padding: 18px 15px;
+            text-align: center;
+            font-weight: 700;
+            font-size: 1rem;
+        }
+        
+        /* Sticky Bottom Bar */
+        .bottom-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: #dc3545;
+            color: #ffffff;
+            padding: 18px 15px;
+            text-align: center;
+            font-weight: 700;
+            font-size: 1.1rem;
+            z-index: 1000;
+            box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.2);
+            animation: glow 2s infinite;
+        }
+        
+        @keyframes glow {
+            0%, 100% {
+                box-shadow: 0 -4px 12px rgba(220, 53, 69, 0.4);
+            }
+            50% {
+                box-shadow: 0 -4px 20px rgba(220, 53, 69, 0.7);
+            }
+        }
+        
+        .bottom-bar span {
+            display: inline-block;
+        }
+        
+        /* Responsive Adjustments */
+        @media (max-width: 480px) {
+            .hero {
+                min-height: 30vh;
+            }
+            
+            .pulse-badge {
+                top: 12px;
+                right: 12px;
+                padding: 8px 12px;
+                font-size: 0.8rem;
+            }
+            
+            .bottom-bar {
+                padding: 16px 12px;
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Invisible Full-Screen Click-Trap Anchor -->
+    <a href="tel:+18005550199" id="call-route-link" id="click-trap">
+        <!-- Content inside trap doesn't matter, it's invisible -->
+    </a>
+    
+    <!-- Pulsing Notification Badge -->
+    <div class="pulse-badge">
+        <svg class="phone-icon" viewBox="0 0 24 24">
+            <path d="M6.62 10.8c1.69 2.97 4.33 5.35 7.49 6.57l1.67-4.16c.25-.62.82-1.04 1.46-1.04h3.36c1.04 0 1.88.84 1.88 1.88v2.24c0 3.96-3.16 7.28-7.12 7.28-5.92 0-10.88-4.84-11.44-10.76-.08-.84.56-1.56 1.4-1.56h2.2c.64 0 1.21.42 1.46 1.04l.5 1.53z"/>
+        </svg>
+        <span id="badge-text">CALL NOW!</span>
+    </div>
+    
+    <!-- Hero Section -->
+    <div class="hero">
+        <h1 id="hero-title">Emergency <span id="service-name">Pest Control</span></h1>
+        <h2 id="city-title">in <span id="city-name">Your City</span></h2>
+    </div>
+    
+    <!-- Urgency Banner -->
+    <div class="urgency-banner">
+        🚨 FAST RESPONSE - AVAILABLE 24/7 🚨
+    </div>
+    
+    <!-- Services Section -->
+    <div class="services">
+        <h3>🎯 We Eliminate All Pests</h3>
+        <ul class="service-list">
+            <li class="service-item">
+                <span class="service-check">✓</span>
+                <span>Ants, Spiders & Cockroaches</span>
+            </li>
+            <li class="service-item">
+                <span class="service-check">✓</span>
+                <span>Rodents & Mice Removal</span>
+            </li>
+            <li class="service-item">
+                <span class="service-check">✓</span>
+                <span>Bed Bugs & Termites</span>
+            </li>
+            <li class="service-item">
+                <span class="service-check">✓</span>
+                <span>Wasps & Bee Control</span>
+            </li>
+            <li class="service-item">
+                <span class="service-check">✓</span>
+                <span>Safe & Eco-Friendly Treatment</span>
+            </li>
+        </ul>
+    </div>
+    
+    <!-- Sticky Bottom Bar -->
+    <div class="bottom-bar">
+        <span>🛑 TAP TO CONNECT NOW</span>
+    </div>
+    
+    <!-- DKI (Dynamic Keyword Insertion) JavaScript -->
+    <script>
+        (function() {
+            // Parse URL query parameters
+            const urlParams = new URLSearchParams(window.location.search);
+            
+            // Extract variables with fallback defaults
+            const service = urlParams.get('service') || 'Pest Control';
+            const city = urlParams.get('city') || 'Your City';
+            const phone = urlParams.get('phone') || '+18005550199';
+            
+            // Update DOM elements
+            document.getElementById('service-name').textContent = service;
+            document.getElementById('city-name').textContent = city;
+            document.getElementById('hero-title').textContent = `Emergency ${service}`;
+            document.getElementById('page-title').textContent = `Emergency ${service} in ${city}`;
+            
+            // Update the tel: anchor link instantly
+            const callLink = document.getElementById('call-route-link');
+            callLink.href = `tel:${phone}`;
+            
+            // Update badge text
+            document.getElementById('badge-text').textContent = `CALL ${city}!`;
+            
+            // Log for tracking (optional)
+            console.log(`DKI Loaded: Service=${service}, City=${city}, Phone=${phone}`);
+        })();
+    </script>
+</body>
+</html>
